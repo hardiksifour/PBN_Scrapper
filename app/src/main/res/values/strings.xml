@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">UI Hierarchy Inspector</string>
+    <string name="service_description">Reads the on-screen UI hierarchy (views, text, ids, bounds, states) of the one app you select inside UI Hierarchy Inspector and saves it locally as JSON. Nothing is sent over the network.</string>
+</resources>
